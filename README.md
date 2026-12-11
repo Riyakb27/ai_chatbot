@@ -25,6 +25,3 @@ API keys are stored securely using Google Colab Secrets. No actual API keys are 
 2. Configure your API keys in Colab Secrets.
 3. Run the code cells.
 4. Start chatting with the chatbot.
-
-## Author
-Riya K B
